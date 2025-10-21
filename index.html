@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Inteligente con Reconocimiento de Audio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/speech-commands@latest/dist/speech-commands.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Casa Inteligente con Reconocimiento de Audio</h1>
+            <p>Haz palmas para activar la alarma de la casa</p>
+        </header>
+        
+        <div class="controls">
+            <button id="startBtn" class="btn">Iniciar Reconocimiento</button>
+            <button id="stopBtn" class="btn" disabled>Detener Reconocimiento</button>
+            <div id="status" class="status">Presiona "Iniciar Reconocimiento" para comenzar</div>
+        </div>
+        
+        <div id="canvas-container"></div>
+        
+        <div id="alert" class="alert hidden">
+            <h2>¡DETECTANDO PELIGRO!</h2>
+            <p>Se han detectado palmas</p>
+        </div>
+        
+        <div class="info">
+            <h3>Instrucciones:</h3>
+            <ul>
+                <li>Haz clic en "Iniciar Reconocimiento" para activar el micrófono</li>
+                <li>Haz palmas para activar la alarma de la casa</li>
+                <li>El ruido de fondo mantendrá la casa en estado normal</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
